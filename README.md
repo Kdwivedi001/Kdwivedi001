@@ -1,4 +1,3 @@
-<!-- Kdwivedi001 / Profile README -->
 <div align="center">
   <img src="./assets/ascii-hero.gif" width="100%" alt="Kanha Dwivedi — Software engineering, Excel and data analytics, equity and derivatives markets. Animated ASCII portrait." />
   <br />
